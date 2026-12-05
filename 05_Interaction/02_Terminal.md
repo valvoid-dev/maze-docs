@@ -8,7 +8,7 @@ the package.
 Compiles routes and configs.
 
 ```
-php maze cache
+./maze cache
 ```
 
 ## Clear Command
@@ -16,7 +16,7 @@ php maze cache
 Deletes cached routes and configs.
 
 ```
-php maze clear
+./maze clear
 ```
 
 ## Routes Command
@@ -24,7 +24,7 @@ php maze clear
 Lists all routes.
 
 ```
-php maze routes
+./maze routes
 ```
 
 ## Config Command
@@ -32,5 +32,5 @@ php maze routes
 Show config.
 
 ```
-php maze config
+./maze config
 ```

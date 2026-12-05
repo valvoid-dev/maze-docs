@@ -31,8 +31,7 @@ your `fusion.json` metadata. For example, using a pathname also called `configs`
 ## Directory Organization
 
 Maze recursively loops through directories mapped via structure metadata,
-loading all files and subdirectories in alphabetical order. For example, the custom `configs` directory 
-mapped above could have the following content:
+loading all files and subdirectories in alphabetical order. For example, the custom `configs` directory mapped above could have the following content:
 
 - `subdirectory` 
   - `config.php` 
