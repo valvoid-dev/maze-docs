@@ -1,15 +1,12 @@
 # Maze Docs
 
-This repository is the separated documentation for the 
-[Maze PHP Router](https://gitlab.com/valvoid/maze/code).
-For a user-friendly, rendered version of this documentation, 
-visit the [detail page](https://valvoid.com/registry/packages/99/maze-php-router/docs/prologue/maze)
+This repository contains the documentation for the
+[Maze](https://github.com/valvoid-dev/maze) PHP Router. For a user-friendly, rendered version of the documentation, visit the package's [detail page](https://valvoid.com/registry/packages/99/maze-php-router/docs/prologue/maze)
 of the package.
 
 ## Contribution
 
-Each merge request serves as confirmation to transfer ownership to the project
-and must meet the following criteria:
+Each merge request serves as confirmation of ownership transfer to the project and must meet the following criteria:
 
 - The code is your own intellectual property.
 - Neutral content. Free from political bias, for example.
